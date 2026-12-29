@@ -16,16 +16,6 @@ Any logo inside a cinematic 3D world: a web page, stills and a looping video.
 npx skills add aiuniqreate/logo-to-world
 ```
 
-### [Logo to game](https://github.com/aiuniqreate/logo-to-game)
-
-A playable 3D game in one HTML file, with your logo, colours and promo code.
-
-[![A coin run and a tower stack made from one logo](media/two-games.jpg)](https://github.com/aiuniqreate/logo-to-game)
-
-```bash
-npx skills add aiuniqreate/logo-to-game
-```
-
 ### [Make 3D look real](https://github.com/aiuniqreate/make-3d-look-real)
 
 Ten checked steps from a flat three.js scene to a cinematic one.
@@ -54,6 +44,14 @@ Client reports where every number opens the rows behind it. Made-up figures stop
 ```bash
 npx skills add aiuniqreate/report-with-receipts
 ```
+
+## Made for you: your logo as a playable game
+
+A 3D game with your logo, colours and promo code, built by us for your launch, sale or event. This one is a paid service, not a download.
+
+[![A coin run and a tower stack made from one logo](media/two-games.jpg)](https://aiuniqreate.github.io/logo-to-game/example/dash.html)
+
+[▶ Play the coin run](https://aiuniqreate.github.io/logo-to-game/example/dash.html) · [▶ Play the tower stack](https://aiuniqreate.github.io/logo-to-game/example/stack.html) · [**Get one for your brand →**](https://aiuniqreate.apps.grok.bot/#brief)
 
 ## Our promise for every skill
 
