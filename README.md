@@ -45,14 +45,6 @@ Client reports where every number opens the rows behind it. Made-up figures stop
 npx skills add aiuniqreate/report-with-receipts
 ```
 
-## Made for you: your logo as a playable game
-
-A 3D game with your logo, colours and promo code, built by us for your launch, sale or event. This one is a paid service, not a download.
-
-[![A coin run and a tower stack made from one logo](media/two-games.jpg)](https://aiuniqreate.github.io/logo-to-game/example/dash.html)
-
-[▶ Play the coin run](https://aiuniqreate.github.io/logo-to-game/example/dash.html) · [▶ Play the tower stack](https://aiuniqreate.github.io/logo-to-game/example/stack.html) · [**Get one for your brand →**](https://aiuniqreate.apps.grok.bot/#brief)
-
 ## Our promise for every skill
 
 - **Readable:** the source is plain text, so you can check it before you run it.
@@ -74,6 +66,6 @@ If you copy the code, the licence says you must keep the AIUNIQreate copyright n
 
 Open an issue and tell us the job you repeat every week. We build the ones people ask for most.
 
-[Instagram](https://instagram.com/aiuniqreate) · [YouTube](https://youtube.com/@Aiuniqreate) · [Hire us for a custom skill](https://aiuniqreate.apps.grok.bot/#brief)
+[Instagram](https://instagram.com/aiuniqreate) · [YouTube](https://youtube.com/@Aiuniqreate) · [Hire us for a custom skill](https://aiuniqreate.github.io/)
 
 Independent skills, not made or endorsed by Anthropic.
